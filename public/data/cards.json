@@ -1,19 +1,17 @@
 {
- "updatedAt": "2026-12-02T16:56:36.495Z",
- "date": "2026-12-02",
+ "updatedAt": "2026-12-03T01:25:22.556Z",
+ "date": "2026-12-03",
  "usdJpy": 161.36,
  "sources": {
   "tcgplayer": {
    "via": "tcgcsv.com",
-   "lastUpdated": "2026-12-01T20:05:31+0000"
+   "lastUpdated": "2026-12-02T20:05:44+0000"
   },
   "yuyutei": {
-   "fetched": false
+   "fetched": true
   }
  },
- "warnings": [
-  "Yuyu-tei fetch failed: HTTP 403 for https://yuyu-tei.jp/sell/opc/s/search?search_word=%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%83%91%E3%83%A9%E3%83%AC%E3%83%AB"
- ],
+ "warnings": [],
  "cards": [
   {
    "id": "EB01-006",
@@ -21,7 +19,7 @@
    "variant": "manga",
    "print": "original",
    "setCode": "EB01",
-   "setName": "Extra Booster: Memorial Collection",
+   "setName": "EB01: Extra Booster Memorial Collection",
    "name": "Tony Tony.Chopper",
    "nameJa": "トニートニー・チョッパー",
    "rarity": "SR",
@@ -29,8 +27,8 @@
     "productId": 544532,
     "productName": "Tony Tony.Chopper (Alternate Art) (Manga)",
     "groupId": 23333,
-    "groupName": "Extra Booster: Memorial Collection",
-    "url": "https://www.tcgplayer.com/product/544532/one-piece-card-game-extra-booster-memorial-collection-tony-tonychopper-alternate-art-manga",
+    "groupName": "EB01: Extra Booster Memorial Collection",
+    "url": "https://www.tcgplayer.com/product/544532/one-piece-card-game-eb01-extra-booster-memorial-collection-tony-tonychopper-alternate-art-manga",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/544532_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/544532_in_1000x1000.jpg",
     "released": "2024-05-03"
@@ -49,13 +47,13 @@
      "low": 3999.99,
      "mid": 4150
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": {
      "sell": 198000,
      "buy": 120000,
      "stock": 0
     },
-    "jpAsOf": "2026-12-02"
+    "jpAsOf": "2026-12-03"
    }
   },
   {
@@ -64,7 +62,7 @@
    "variant": "manga",
    "print": "reprint",
    "setCode": "EB01",
-   "setName": "Extra Booster: Memorial Collection",
+   "setName": "EB01: Extra Booster Memorial Collection",
    "name": "Tony Tony.Chopper",
    "nameJa": null,
    "rarity": "SR",
@@ -72,8 +70,8 @@
     "productId": 587962,
     "productName": "Tony Tony.Chopper (EB01-006) (Manga)",
     "groupId": 23496,
-    "groupName": "Premium Booster -The Best-",
-    "url": "https://www.tcgplayer.com/product/587962/one-piece-card-game-premium-booster-the-best-tony-tonychopper-eb01-006-manga",
+    "groupName": "PRB01: Premium Booster -The Best-",
+    "url": "https://www.tcgplayer.com/product/587962/one-piece-card-game-prb01-premium-booster-the-best-tony-tonychopper-eb01-006-manga",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/587962_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/587962_in_1000x1000.jpg",
     "released": "2024-11-08"
@@ -85,7 +83,7 @@
      "low": 2999,
      "mid": 2999.99
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": null,
     "jpAsOf": null
    }
@@ -96,7 +94,7 @@
    "variant": "manga",
    "print": "original",
    "setCode": "EB02",
-   "setName": "Extra Booster: Anime 25th Collection",
+   "setName": "EB02: Extra Booster Anime 25th Collection",
    "name": "Monkey.D.Luffy",
    "nameJa": "モンキー・D・ルフィ",
    "rarity": "SEC",
@@ -104,8 +102,8 @@
     "productId": 629167,
     "productName": "Monkey.D.Luffy (061) (Manga)",
     "groupId": 23834,
-    "groupName": "Extra Booster: Anime 25th Collection",
-    "url": "https://www.tcgplayer.com/product/629167/one-piece-card-game-extra-booster-anime-25th-collection-monkeydluffy-061-manga",
+    "groupName": "EB02: Extra Booster Anime 25th Collection",
+    "url": "https://www.tcgplayer.com/product/629167/one-piece-card-game-eb02-extra-booster-anime-25th-collection-monkeydluffy-061-manga",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/629167_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/629167_in_1000x1000.jpg",
     "released": "2025-05-09"
@@ -124,13 +122,13 @@
      "low": 3999.94,
      "mid": 4500
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": {
      "sell": 398000,
      "buy": 300000,
      "stock": 0
     },
-    "jpAsOf": "2026-12-02"
+    "jpAsOf": "2026-12-03"
    }
   },
   {
@@ -139,7 +137,7 @@
    "variant": "manga",
    "print": "original",
    "setCode": "EB03",
-   "setName": "Extra Booster: One Piece Heroines Edition",
+   "setName": "EB03: Extra Booster One Piece Heroines Edition",
    "name": "Uta",
    "nameJa": "ウタ",
    "rarity": "SEC",
@@ -147,8 +145,8 @@
     "productId": 672817,
     "productName": "Uta (061) (Manga)",
     "groupId": 24545,
-    "groupName": "Extra Booster: One Piece Heroines Edition",
-    "url": "https://www.tcgplayer.com/product/672817/one-piece-card-game-extra-booster-one-piece-heroines-edition-uta-061-manga",
+    "groupName": "EB03: Extra Booster One Piece Heroines Edition",
+    "url": "https://www.tcgplayer.com/product/672817/one-piece-card-game-eb03-extra-booster-one-piece-heroines-edition-uta-061-manga",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/672817_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/672817_in_1000x1000.jpg",
     "released": "2026-02-20"
@@ -167,13 +165,13 @@
      "low": 764.5,
      "mid": 883.88
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": {
      "sell": 99800,
      "buy": 70000,
      "stock": 0
     },
-    "jpAsOf": "2026-12-02"
+    "jpAsOf": "2026-12-03"
    }
   },
   {
@@ -182,7 +180,7 @@
    "variant": "manga",
    "print": "original",
    "setCode": "EB04",
-   "setName": "Adventure on Kami's Island",
+   "setName": "OP15-EB04: Adventure on Kami's Island",
    "name": "Koby",
    "nameJa": "コビー",
    "rarity": "SR",
@@ -190,8 +188,8 @@
     "productId": 685313,
     "productName": "Koby (EB04-044) (Manga)",
     "groupId": 24637,
-    "groupName": "Adventure on Kami's Island",
-    "url": "https://www.tcgplayer.com/product/685313/one-piece-card-game-adventure-on-kamis-island-koby-eb04-044-manga",
+    "groupName": "OP15-EB04: Adventure on Kami's Island",
+    "url": "https://www.tcgplayer.com/product/685313/one-piece-card-game-op15-eb04-adventure-on-kamis-island-koby-eb04-044-manga",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/685313_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/685313_in_1000x1000.jpg",
     "released": "2026-04-03"
@@ -206,17 +204,17 @@
    },
    "price": {
     "en": {
-     "market": 572.35,
+     "market": 565.1,
      "low": 450,
-     "mid": 533.96
+     "mid": 520
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": {
      "sell": 79800,
      "buy": 55000,
      "stock": 0
     },
-    "jpAsOf": "2026-12-02"
+    "jpAsOf": "2026-12-03"
    }
   },
   {
@@ -225,7 +223,7 @@
    "variant": "manga",
    "print": "original",
    "setCode": "EB05",
-   "setName": "Extra Booster: One Piece Heroines Edition Vol. 2",
+   "setName": "EB05: Extra Booster One Piece Heroines Edition Vol. 2",
    "name": "Nico Robin",
    "nameJa": "ニコ・ロビン",
    "rarity": "L",
@@ -233,8 +231,8 @@
     "productId": 726218,
     "productName": "Nico Robin (010) (Super Leader Alternate Art)",
     "groupId": 24820,
-    "groupName": "Extra Booster: One Piece Heroines Edition Vol. 2",
-    "url": "https://www.tcgplayer.com/product/726218/one-piece-card-game-extra-booster-one-piece-heroines-edition-vol-2-nico-robin-010-super-leader-alternate-art",
+    "groupName": "EB05: Extra Booster One Piece Heroines Edition Vol. 2",
+    "url": "https://www.tcgplayer.com/product/726218/one-piece-card-game-eb05-extra-booster-one-piece-heroines-edition-vol-2-nico-robin-010-super-leader-alternate-art",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/726218_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/726218_in_1000x1000.jpg",
     "released": "2026-10-30"
@@ -250,16 +248,16 @@
    "price": {
     "en": {
      "market": 1269.38,
-     "low": 1445,
-     "mid": 1796.85
+     "low": 1269.38,
+     "mid": 1648.42
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": {
      "sell": 128000,
      "buy": 65000,
      "stock": 1
     },
-    "jpAsOf": "2026-12-02"
+    "jpAsOf": "2026-12-03"
    }
   },
   {
@@ -268,7 +266,7 @@
    "variant": "manga",
    "print": "original",
    "setCode": "EB05",
-   "setName": "Extra Booster: One Piece Heroines Edition Vol. 2",
+   "setName": "EB05: Extra Booster One Piece Heroines Edition Vol. 2",
    "name": "Shirahoshi",
    "nameJa": "しらほし",
    "rarity": "SR",
@@ -276,8 +274,8 @@
     "productId": 718677,
     "productName": "Shirahoshi (Manga)",
     "groupId": 24820,
-    "groupName": "Extra Booster: One Piece Heroines Edition Vol. 2",
-    "url": "https://www.tcgplayer.com/product/718677/one-piece-card-game-extra-booster-one-piece-heroines-edition-vol-2-shirahoshi-manga",
+    "groupName": "EB05: Extra Booster One Piece Heroines Edition Vol. 2",
+    "url": "https://www.tcgplayer.com/product/718677/one-piece-card-game-eb05-extra-booster-one-piece-heroines-edition-vol-2-shirahoshi-manga",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/718677_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/718677_in_1000x1000.jpg",
     "released": "2026-10-30"
@@ -293,16 +291,16 @@
    "price": {
     "en": {
      "market": 425.3,
-     "low": 430,
-     "mid": 578
+     "low": 424,
+     "mid": 549.21
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": {
      "sell": 69800,
      "buy": 25000,
      "stock": 2
     },
-    "jpAsOf": "2026-12-02"
+    "jpAsOf": "2026-12-03"
    }
   },
   {
@@ -311,7 +309,7 @@
    "variant": "manga",
    "print": "reprint",
    "setCode": "OP01",
-   "setName": "Romance Dawn",
+   "setName": "OP01: Romance Dawn",
    "name": "Nami",
    "nameJa": "ナミ",
    "rarity": "R",
@@ -319,8 +317,8 @@
     "productId": 587966,
     "productName": "Nami (OP01-016) (Manga)",
     "groupId": 23496,
-    "groupName": "Premium Booster -The Best-",
-    "url": "https://www.tcgplayer.com/product/587966/one-piece-card-game-premium-booster-the-best-nami-op01-016-manga",
+    "groupName": "PRB01: Premium Booster -The Best-",
+    "url": "https://www.tcgplayer.com/product/587966/one-piece-card-game-prb01-premium-booster-the-best-nami-op01-016-manga",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/587966_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/587966_in_1000x1000.jpg",
     "released": "2024-11-08"
@@ -337,15 +335,15 @@
     "en": {
      "market": 2043.68,
      "low": 1601.24,
-     "mid": 2029.73
+     "mid": 2024
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": {
      "sell": 99800,
      "buy": 60000,
      "stock": 0
     },
-    "jpAsOf": "2026-12-02"
+    "jpAsOf": "2026-12-03"
    }
   },
   {
@@ -354,7 +352,7 @@
    "variant": "manga",
    "print": "original",
    "setCode": "OP01",
-   "setName": "Romance Dawn",
+   "setName": "OP01: Romance Dawn",
    "name": "Shanks",
    "nameJa": "シャンクス",
    "rarity": "SEC",
@@ -362,8 +360,8 @@
     "productId": 454666,
     "productName": "Shanks (Parallel) (Manga) (Alternate Art)",
     "groupId": 3188,
-    "groupName": "Romance Dawn",
-    "url": "https://www.tcgplayer.com/product/454666/one-piece-card-game-romance-dawn-shanks-parallel-manga-alternate-art",
+    "groupName": "OP01: Romance Dawn",
+    "url": "https://www.tcgplayer.com/product/454666/one-piece-card-game-op01-romance-dawn-shanks-parallel-manga-alternate-art",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/454666_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/454666_in_1000x1000.jpg",
     "released": "2022-12-02"
@@ -382,13 +380,13 @@
      "low": 2195,
      "mid": 2425
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": {
      "sell": 128000,
      "buy": 90000,
      "stock": 0
     },
-    "jpAsOf": "2026-12-02"
+    "jpAsOf": "2026-12-03"
    }
   },
   {
@@ -397,7 +395,7 @@
    "variant": "manga",
    "print": "reprint",
    "setCode": "OP01",
-   "setName": "Romance Dawn",
+   "setName": "OP01: Romance Dawn",
    "name": "Shanks",
    "nameJa": "シャンクス",
    "rarity": "SEC",
@@ -405,8 +403,8 @@
     "productId": 587708,
     "productName": "Shanks (Manga)",
     "groupId": 23496,
-    "groupName": "Premium Booster -The Best-",
-    "url": "https://www.tcgplayer.com/product/587708/one-piece-card-game-premium-booster-the-best-shanks-manga",
+    "groupName": "PRB01: Premium Booster -The Best-",
+    "url": "https://www.tcgplayer.com/product/587708/one-piece-card-game-prb01-premium-booster-the-best-shanks-manga",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/587708_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/587708_in_1000x1000.jpg",
     "released": "2024-11-08"
@@ -422,16 +420,16 @@
    "price": {
     "en": {
      "market": 1197.71,
-     "low": 1126.88,
+     "low": 1126.86,
      "mid": 1174.41
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": {
      "sell": 198000,
      "buy": 100000,
      "stock": 0
     },
-    "jpAsOf": "2026-12-02"
+    "jpAsOf": "2026-12-03"
    }
   },
   {
@@ -440,7 +438,7 @@
    "variant": "manga",
    "print": "original",
    "setCode": "OP02",
-   "setName": "Paramount War",
+   "setName": "OP02: Paramount War",
    "name": "Portgas.D.Ace",
    "nameJa": "ポートガス・D・エース",
    "rarity": "SR",
@@ -448,8 +446,8 @@
     "productId": 485862,
     "productName": "Portgas.D.Ace (Parallel) (Manga) (Alternate Art)",
     "groupId": 17698,
-    "groupName": "Paramount War",
-    "url": "https://www.tcgplayer.com/product/485862/one-piece-card-game-paramount-war-portgasdace-parallel-manga-alternate-art",
+    "groupName": "OP02: Paramount War",
+    "url": "https://www.tcgplayer.com/product/485862/one-piece-card-game-op02-paramount-war-portgasdace-parallel-manga-alternate-art",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/485862_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/485862_in_1000x1000.jpg",
     "released": "2023-03-10"
@@ -466,15 +464,15 @@
     "en": {
      "market": 54.56,
      "low": 1800,
-     "mid": 2947.49
+     "mid": 2899.99
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": {
      "sell": 148000,
      "buy": 80000,
      "stock": 0
     },
-    "jpAsOf": "2026-12-02"
+    "jpAsOf": "2026-12-03"
    }
   },
   {
@@ -483,7 +481,7 @@
    "variant": "manga",
    "print": "reprint",
    "setCode": "OP02",
-   "setName": "Paramount War",
+   "setName": "OP02: Paramount War",
    "name": "Portgas.D.Ace",
    "nameJa": "ポートガス・D・エース",
    "rarity": "SR",
@@ -491,8 +489,8 @@
     "productId": 587709,
     "productName": "Portgas.D.Ace (Manga)",
     "groupId": 23496,
-    "groupName": "Premium Booster -The Best-",
-    "url": "https://www.tcgplayer.com/product/587709/one-piece-card-game-premium-booster-the-best-portgasdace-manga",
+    "groupName": "PRB01: Premium Booster -The Best-",
+    "url": "https://www.tcgplayer.com/product/587709/one-piece-card-game-prb01-premium-booster-the-best-portgasdace-manga",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/587709_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/587709_in_1000x1000.jpg",
     "released": "2024-11-08"
@@ -511,13 +509,13 @@
      "low": 2000,
      "mid": 2041.44
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": {
      "sell": 198000,
      "buy": 100000,
      "stock": 0
     },
-    "jpAsOf": "2026-12-02"
+    "jpAsOf": "2026-12-03"
    }
   },
   {
@@ -526,7 +524,7 @@
    "variant": "manga",
    "print": "original",
    "setCode": "OP03",
-   "setName": "Pillars of Strength",
+   "setName": "OP03: Pillars of Strength",
    "name": "Sogeking",
    "nameJa": "そげキング",
    "rarity": "SEC",
@@ -534,8 +532,8 @@
     "productId": 500118,
     "productName": "Sogeking (Alternate Art) (Manga)",
     "groupId": 22890,
-    "groupName": "Pillars of Strength",
-    "url": "https://www.tcgplayer.com/product/500118/one-piece-card-game-pillars-of-strength-sogeking-alternate-art-manga",
+    "groupName": "OP03: Pillars of Strength",
+    "url": "https://www.tcgplayer.com/product/500118/one-piece-card-game-op03-pillars-of-strength-sogeking-alternate-art-manga",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/500118_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/500118_in_1000x1000.jpg",
     "released": "2023-06-30"
@@ -552,15 +550,15 @@
     "en": {
      "market": 845.59,
      "low": 589.99,
-     "mid": 786.83
+     "mid": 737.99
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": {
      "sell": 79800,
      "buy": 40000,
      "stock": 1
     },
-    "jpAsOf": "2026-12-02"
+    "jpAsOf": "2026-12-03"
    }
   },
   {
@@ -569,7 +567,7 @@
    "variant": "manga",
    "print": "reprint",
    "setCode": "OP03",
-   "setName": "Pillars of Strength",
+   "setName": "OP03: Pillars of Strength",
    "name": "Sogeking",
    "nameJa": "そげキング",
    "rarity": "SEC",
@@ -577,8 +575,8 @@
     "productId": 587710,
     "productName": "Sogeking (Manga)",
     "groupId": 23496,
-    "groupName": "Premium Booster -The Best-",
-    "url": "https://www.tcgplayer.com/product/587710/one-piece-card-game-premium-booster-the-best-sogeking-manga",
+    "groupName": "PRB01: Premium Booster -The Best-",
+    "url": "https://www.tcgplayer.com/product/587710/one-piece-card-game-prb01-premium-booster-the-best-sogeking-manga",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/587710_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/587710_in_1000x1000.jpg",
     "released": "2024-11-08"
@@ -597,13 +595,13 @@
      "low": 699.99,
      "mid": 707
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": {
      "sell": 79800,
      "buy": 40000,
      "stock": 0
     },
-    "jpAsOf": "2026-12-02"
+    "jpAsOf": "2026-12-03"
    }
   },
   {
@@ -612,7 +610,7 @@
    "variant": "manga",
    "print": "original",
    "setCode": "OP04",
-   "setName": "Kingdoms of Intrigue",
+   "setName": "OP04: Kingdoms of Intrigue",
    "name": "Sabo",
    "nameJa": "サボ",
    "rarity": "SR",
@@ -620,8 +618,8 @@
     "productId": 516558,
     "productName": "Sabo (Alternate Art) (Manga)",
     "groupId": 23024,
-    "groupName": "Kingdoms of Intrigue",
-    "url": "https://www.tcgplayer.com/product/516558/one-piece-card-game-kingdoms-of-intrigue-sabo-alternate-art-manga",
+    "groupName": "OP04: Kingdoms of Intrigue",
+    "url": "https://www.tcgplayer.com/product/516558/one-piece-card-game-op04-kingdoms-of-intrigue-sabo-alternate-art-manga",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/516558_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/516558_in_1000x1000.jpg",
     "released": "2023-09-22"
@@ -638,15 +636,15 @@
     "en": {
      "market": 696.3,
      "low": 533.64,
-     "mid": 650
+     "mid": 635
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": {
      "sell": 99800,
      "buy": 50000,
      "stock": 0
     },
-    "jpAsOf": "2026-12-02"
+    "jpAsOf": "2026-12-03"
    }
   },
   {
@@ -655,7 +653,7 @@
    "variant": "manga",
    "print": "reprint",
    "setCode": "OP04",
-   "setName": "Kingdoms of Intrigue",
+   "setName": "OP04: Kingdoms of Intrigue",
    "name": "Sabo",
    "nameJa": "サボ",
    "rarity": "SR",
@@ -663,8 +661,8 @@
     "productId": 587958,
     "productName": "Sabo (OP04-083) (Manga)",
     "groupId": 23496,
-    "groupName": "Premium Booster -The Best-",
-    "url": "https://www.tcgplayer.com/product/587958/one-piece-card-game-premium-booster-the-best-sabo-op04-083-manga",
+    "groupName": "PRB01: Premium Booster -The Best-",
+    "url": "https://www.tcgplayer.com/product/587958/one-piece-card-game-prb01-premium-booster-the-best-sabo-op04-083-manga",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/587958_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/587958_in_1000x1000.jpg",
     "released": "2024-11-08"
@@ -681,15 +679,15 @@
     "en": {
      "market": 675.5,
      "low": 450,
-     "mid": 616
+     "mid": 629.99
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": {
      "sell": 99800,
      "buy": 50000,
      "stock": 0
     },
-    "jpAsOf": "2026-12-02"
+    "jpAsOf": "2026-12-03"
    }
   },
   {
@@ -698,7 +696,7 @@
    "variant": "manga",
    "print": "original",
    "setCode": "OP05",
-   "setName": "Awakening of the New Era",
+   "setName": "OP05: Awakening of the New Era",
    "name": "Trafalgar Law",
    "nameJa": "トラファルガー・ロー",
    "rarity": "SR",
@@ -706,8 +704,8 @@
     "productId": 527019,
     "productName": "Trafalgar Law (069) (Alternate Art) (Manga)",
     "groupId": 23213,
-    "groupName": "Awakening of the New Era",
-    "url": "https://www.tcgplayer.com/product/527019/one-piece-card-game-awakening-of-the-new-era-trafalgar-law-069-alternate-art-manga",
+    "groupName": "OP05: Awakening of the New Era",
+    "url": "https://www.tcgplayer.com/product/527019/one-piece-card-game-op05-awakening-of-the-new-era-trafalgar-law-069-alternate-art-manga",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/527019_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/527019_in_1000x1000.jpg",
     "released": "2023-12-08"
@@ -723,16 +721,16 @@
    "price": {
     "en": {
      "market": 1700.87,
-     "low": 1550,
+     "low": 1649.99,
      "mid": 2000
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": {
      "sell": 128000,
      "buy": 70000,
      "stock": 0
     },
-    "jpAsOf": "2026-12-02"
+    "jpAsOf": "2026-12-03"
    }
   },
   {
@@ -741,7 +739,7 @@
    "variant": "manga",
    "print": "reprint",
    "setCode": "OP05",
-   "setName": "Awakening of the New Era",
+   "setName": "OP05: Awakening of the New Era",
    "name": "Trafalgar Law",
    "nameJa": null,
    "rarity": "SR",
@@ -749,8 +747,8 @@
     "productId": 587959,
     "productName": "Trafalgar Law (OP05-069) (Manga)",
     "groupId": 23496,
-    "groupName": "Premium Booster -The Best-",
-    "url": "https://www.tcgplayer.com/product/587959/one-piece-card-game-premium-booster-the-best-trafalgar-law-op05-069-manga",
+    "groupName": "PRB01: Premium Booster -The Best-",
+    "url": "https://www.tcgplayer.com/product/587959/one-piece-card-game-prb01-premium-booster-the-best-trafalgar-law-op05-069-manga",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/587959_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/587959_in_1000x1000.jpg",
     "released": "2024-11-08"
@@ -762,7 +760,7 @@
      "low": 900,
      "mid": 1051
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": null,
     "jpAsOf": null
    }
@@ -773,7 +771,7 @@
    "variant": "manga",
    "print": "original",
    "setCode": "OP05",
-   "setName": "Awakening of the New Era",
+   "setName": "OP05: Awakening of the New Era",
    "name": "Eustass\"Captain\"Kid",
    "nameJa": "ユースタス・キッド",
    "rarity": "SR",
@@ -781,8 +779,8 @@
     "productId": 527020,
     "productName": "Eustass\"Captain\"Kid (Alternate Art) (Manga)",
     "groupId": 23213,
-    "groupName": "Awakening of the New Era",
-    "url": "https://www.tcgplayer.com/product/527020/one-piece-card-game-awakening-of-the-new-era-eustasscaptainkid-alternate-art-manga",
+    "groupName": "OP05: Awakening of the New Era",
+    "url": "https://www.tcgplayer.com/product/527020/one-piece-card-game-op05-awakening-of-the-new-era-eustasscaptainkid-alternate-art-manga",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/527020_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/527020_in_1000x1000.jpg",
     "released": "2023-12-08"
@@ -801,13 +799,13 @@
      "low": 583,
      "mid": 699.99
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": {
      "sell": 79800,
      "buy": 40000,
      "stock": 0
     },
-    "jpAsOf": "2026-12-02"
+    "jpAsOf": "2026-12-03"
    }
   },
   {
@@ -816,7 +814,7 @@
    "variant": "manga",
    "print": "reprint",
    "setCode": "OP05",
-   "setName": "Awakening of the New Era",
+   "setName": "OP05: Awakening of the New Era",
    "name": "Eustass\"Captain\"Kid",
    "nameJa": null,
    "rarity": "SR",
@@ -824,8 +822,8 @@
     "productId": 587960,
     "productName": "Eustass\"Captain\"Kid (OP05-074) (Manga)",
     "groupId": 23496,
-    "groupName": "Premium Booster -The Best-",
-    "url": "https://www.tcgplayer.com/product/587960/one-piece-card-game-premium-booster-the-best-eustasscaptainkid-op05-074-manga",
+    "groupName": "PRB01: Premium Booster -The Best-",
+    "url": "https://www.tcgplayer.com/product/587960/one-piece-card-game-prb01-premium-booster-the-best-eustasscaptainkid-op05-074-manga",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/587960_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/587960_in_1000x1000.jpg",
     "released": "2024-11-08"
@@ -837,7 +835,7 @@
      "low": 600,
      "mid": 839.7
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": null,
     "jpAsOf": null
    }
@@ -848,7 +846,7 @@
    "variant": "manga",
    "print": "original",
    "setCode": "OP05",
-   "setName": "Awakening of the New Era",
+   "setName": "OP05: Awakening of the New Era",
    "name": "Monkey.D.Luffy",
    "nameJa": "モンキー・D・ルフィ",
    "rarity": "SEC",
@@ -856,8 +854,8 @@
     "productId": 527026,
     "productName": "Monkey.D.Luffy (119) (Alternate Art) (Manga)",
     "groupId": 23213,
-    "groupName": "Awakening of the New Era",
-    "url": "https://www.tcgplayer.com/product/527026/one-piece-card-game-awakening-of-the-new-era-monkeydluffy-119-alternate-art-manga",
+    "groupName": "OP05: Awakening of the New Era",
+    "url": "https://www.tcgplayer.com/product/527026/one-piece-card-game-op05-awakening-of-the-new-era-monkeydluffy-119-alternate-art-manga",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/527026_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/527026_in_1000x1000.jpg",
     "released": "2023-12-08"
@@ -876,13 +874,13 @@
      "low": 8500,
      "mid": 20000
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": {
      "sell": 598000,
      "buy": 400000,
      "stock": 0
     },
-    "jpAsOf": "2026-12-02"
+    "jpAsOf": "2026-12-03"
    }
   },
   {
@@ -891,7 +889,7 @@
    "variant": "manga",
    "print": "reprint",
    "setCode": "OP05",
-   "setName": "Awakening of the New Era",
+   "setName": "OP05: Awakening of the New Era",
    "name": "Monkey.D.Luffy",
    "nameJa": null,
    "rarity": "SEC",
@@ -899,8 +897,8 @@
     "productId": 587963,
     "productName": "Monkey.D.Luffy (OP05-119) (Manga)",
     "groupId": 23496,
-    "groupName": "Premium Booster -The Best-",
-    "url": "https://www.tcgplayer.com/product/587963/one-piece-card-game-premium-booster-the-best-monkeydluffy-op05-119-manga",
+    "groupName": "PRB01: Premium Booster -The Best-",
+    "url": "https://www.tcgplayer.com/product/587963/one-piece-card-game-prb01-premium-booster-the-best-monkeydluffy-op05-119-manga",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/587963_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/587963_in_1000x1000.jpg",
     "released": "2024-11-08"
@@ -912,7 +910,7 @@
      "low": 5000,
      "mid": 6499.99
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": null,
     "jpAsOf": null
    }
@@ -923,7 +921,7 @@
    "variant": "manga",
    "print": "original",
    "setCode": "OP06",
-   "setName": "Wings of the Captain",
+   "setName": "OP06: Wings of the Captain",
    "name": "Roronoa Zoro",
    "nameJa": "ロロノア・ゾロ",
    "rarity": "SEC",
@@ -931,8 +929,8 @@
     "productId": 541660,
     "productName": "Roronoa Zoro (Alternate Art) (Manga)",
     "groupId": 23272,
-    "groupName": "Wings of the Captain",
-    "url": "https://www.tcgplayer.com/product/541660/one-piece-card-game-wings-of-the-captain-roronoa-zoro-alternate-art-manga",
+    "groupName": "OP06: Wings of the Captain",
+    "url": "https://www.tcgplayer.com/product/541660/one-piece-card-game-op06-wings-of-the-captain-roronoa-zoro-alternate-art-manga",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/541660_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/541660_in_1000x1000.jpg",
     "released": "2024-03-15"
@@ -951,13 +949,13 @@
      "low": 1500,
      "mid": 2999.8
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": {
      "sell": 198000,
      "buy": 160000,
      "stock": 0
     },
-    "jpAsOf": "2026-12-02"
+    "jpAsOf": "2026-12-03"
    }
   },
   {
@@ -966,7 +964,7 @@
    "variant": "manga",
    "print": "reprint",
    "setCode": "OP06",
-   "setName": "Wings of the Captain",
+   "setName": "OP06: Wings of the Captain",
    "name": "Roronoa Zoro",
    "nameJa": null,
    "rarity": "SEC",
@@ -974,8 +972,8 @@
     "productId": 587964,
     "productName": "Roronoa Zoro (Manga)",
     "groupId": 23496,
-    "groupName": "Premium Booster -The Best-",
-    "url": "https://www.tcgplayer.com/product/587964/one-piece-card-game-premium-booster-the-best-roronoa-zoro-manga",
+    "groupName": "PRB01: Premium Booster -The Best-",
+    "url": "https://www.tcgplayer.com/product/587964/one-piece-card-game-prb01-premium-booster-the-best-roronoa-zoro-manga",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/587964_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/587964_in_1000x1000.jpg",
     "released": "2024-11-08"
@@ -987,7 +985,7 @@
      "low": 3000,
      "mid": 3000.5
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": null,
     "jpAsOf": null
    }
@@ -998,7 +996,7 @@
    "variant": "manga",
    "print": "reprint",
    "setCode": "OP06",
-   "setName": "Wings of the Captain",
+   "setName": "OP06: Wings of the Captain",
    "name": "Sanji",
    "nameJa": "サンジ",
    "rarity": "SEC",
@@ -1006,8 +1004,8 @@
     "productId": 654637,
     "productName": "Sanji - OP06-119 (Manga)",
     "groupId": 24305,
-    "groupName": "Premium Booster -The Best- Vol. 2",
-    "url": "https://www.tcgplayer.com/product/654637/one-piece-card-game-premium-booster-the-best-vol-2-sanji-op06-119-manga",
+    "groupName": "PRB02: Premium Booster -The Best- Vol. 2",
+    "url": "https://www.tcgplayer.com/product/654637/one-piece-card-game-prb02-premium-booster-the-best-vol-2-sanji-op06-119-manga",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/654637_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/654637_in_1000x1000.jpg",
     "released": "2025-10-03"
@@ -1026,13 +1024,13 @@
      "low": 1749.99,
      "mid": 2098.99
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": {
      "sell": 148000,
      "buy": 100000,
      "stock": 0
     },
-    "jpAsOf": "2026-12-02"
+    "jpAsOf": "2026-12-03"
    }
   },
   {
@@ -1041,7 +1039,7 @@
    "variant": "manga",
    "print": "original",
    "setCode": "OP07",
-   "setName": "500 Years in the Future",
+   "setName": "OP07: 500 Years in the Future",
    "name": "Boa Hancock",
    "nameJa": "ボア・ハンコック",
    "rarity": "SR",
@@ -1049,8 +1047,8 @@
     "productId": 545841,
     "productName": "Boa Hancock (051) (Parallel) (Manga)",
     "groupId": 23387,
-    "groupName": "500 Years in the Future",
-    "url": "https://www.tcgplayer.com/product/545841/one-piece-card-game-500-years-in-the-future-boa-hancock-051-parallel-manga",
+    "groupName": "OP07: 500 Years in the Future",
+    "url": "https://www.tcgplayer.com/product/545841/one-piece-card-game-op07-500-years-in-the-future-boa-hancock-051-parallel-manga",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/545841_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/545841_in_1000x1000.jpg",
     "released": "2024-06-28"
@@ -1069,13 +1067,13 @@
      "low": 1200,
      "mid": 1976.5
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": {
      "sell": 148000,
      "buy": 100000,
      "stock": 0
     },
-    "jpAsOf": "2026-12-02"
+    "jpAsOf": "2026-12-03"
    }
   },
   {
@@ -1084,7 +1082,7 @@
    "variant": "manga",
    "print": "original",
    "setCode": "OP08",
-   "setName": "Two Legends",
+   "setName": "OP08: Two Legends",
    "name": "Silvers Rayleigh",
    "nameJa": "シルバーズ･レイリー",
    "rarity": "SEC",
@@ -1092,8 +1090,8 @@
     "productId": 558162,
     "productName": "Silvers Rayleigh (Parallel) (Manga)",
     "groupId": 23462,
-    "groupName": "Two Legends",
-    "url": "https://www.tcgplayer.com/product/558162/one-piece-card-game-two-legends-silvers-rayleigh-parallel-manga",
+    "groupName": "OP08: Two Legends",
+    "url": "https://www.tcgplayer.com/product/558162/one-piece-card-game-op08-two-legends-silvers-rayleigh-parallel-manga",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/558162_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/558162_in_1000x1000.jpg",
     "released": "2024-09-13"
@@ -1108,17 +1106,17 @@
    },
    "price": {
     "en": {
-     "market": 480.27,
+     "market": 479.62,
      "low": 345,
-     "mid": 467.46
+     "mid": 448
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": {
      "sell": 69800,
      "buy": 35000,
      "stock": 0
     },
-    "jpAsOf": "2026-12-02"
+    "jpAsOf": "2026-12-03"
    }
   },
   {
@@ -1127,7 +1125,7 @@
    "variant": "manga",
    "print": "original",
    "setCode": "OP09",
-   "setName": "Emperors in the New World",
+   "setName": "OP09: Emperors in the New World",
    "name": "Shanks",
    "nameJa": "シャンクス",
    "rarity": "SR",
@@ -1135,8 +1133,8 @@
     "productId": 596925,
     "productName": "Shanks (004) (Manga)",
     "groupId": 23589,
-    "groupName": "Emperors in the New World",
-    "url": "https://www.tcgplayer.com/product/596925/one-piece-card-game-emperors-in-the-new-world-shanks-004-manga",
+    "groupName": "OP09: Emperors in the New World",
+    "url": "https://www.tcgplayer.com/product/596925/one-piece-card-game-op09-emperors-in-the-new-world-shanks-004-manga",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/596925_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/596925_in_1000x1000.jpg",
     "released": "2024-12-13"
@@ -1155,13 +1153,13 @@
      "low": 1200,
      "mid": 1649.99
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": {
      "sell": 148000,
      "buy": 75000,
      "stock": 0
     },
-    "jpAsOf": "2026-12-02"
+    "jpAsOf": "2026-12-03"
    }
   },
   {
@@ -1170,7 +1168,7 @@
    "variant": "manga",
    "print": "original",
    "setCode": "OP09",
-   "setName": "Emperors in the New World",
+   "setName": "OP09: Emperors in the New World",
    "name": "Buggy",
    "nameJa": "バギー",
    "rarity": "R",
@@ -1178,8 +1176,8 @@
     "productId": 596984,
     "productName": "Buggy (051) (Manga)",
     "groupId": 23589,
-    "groupName": "Emperors in the New World",
-    "url": "https://www.tcgplayer.com/product/596984/one-piece-card-game-emperors-in-the-new-world-buggy-051-manga",
+    "groupName": "OP09: Emperors in the New World",
+    "url": "https://www.tcgplayer.com/product/596984/one-piece-card-game-op09-emperors-in-the-new-world-buggy-051-manga",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/596984_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/596984_in_1000x1000.jpg",
     "released": "2024-12-13"
@@ -1196,15 +1194,15 @@
     "en": {
      "market": 1360.99,
      "low": 999.99,
-     "mid": 1195
+     "mid": 1200
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": {
      "sell": 99800,
      "buy": 50000,
      "stock": 0
     },
-    "jpAsOf": "2026-12-02"
+    "jpAsOf": "2026-12-03"
    }
   },
   {
@@ -1213,7 +1211,7 @@
    "variant": "manga",
    "print": "original",
    "setCode": "OP09",
-   "setName": "Emperors in the New World",
+   "setName": "OP09: Emperors in the New World",
    "name": "Marshall.D.Teach",
    "nameJa": "マーシャル・D・ティーチ",
    "rarity": "SR",
@@ -1221,8 +1219,8 @@
     "productId": 597035,
     "productName": "Marshall.D.Teach (093) (Manga)",
     "groupId": 23589,
-    "groupName": "Emperors in the New World",
-    "url": "https://www.tcgplayer.com/product/597035/one-piece-card-game-emperors-in-the-new-world-marshalldteach-093-manga",
+    "groupName": "OP09: Emperors in the New World",
+    "url": "https://www.tcgplayer.com/product/597035/one-piece-card-game-op09-emperors-in-the-new-world-marshalldteach-093-manga",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/597035_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/597035_in_1000x1000.jpg",
     "released": "2024-12-13"
@@ -1238,16 +1236,16 @@
    "price": {
     "en": {
      "market": 1850.31,
-     "low": 1694.99,
+     "low": 1694.98,
      "mid": 2000
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": {
      "sell": 128000,
      "buy": 70000,
      "stock": 0
     },
-    "jpAsOf": "2026-12-02"
+    "jpAsOf": "2026-12-03"
    }
   },
   {
@@ -1256,7 +1254,7 @@
    "variant": "manga",
    "print": "original",
    "setCode": "OP09",
-   "setName": "Emperors in the New World",
+   "setName": "OP09: Emperors in the New World",
    "name": "Gol.D.Roger",
    "nameJa": "ゴール・D・ロジャー",
    "rarity": "SEC",
@@ -1264,8 +1262,8 @@
     "productId": 597065,
     "productName": "Gol.D.Roger (Manga)",
     "groupId": 23589,
-    "groupName": "Emperors in the New World",
-    "url": "https://www.tcgplayer.com/product/597065/one-piece-card-game-emperors-in-the-new-world-goldroger-manga",
+    "groupName": "OP09: Emperors in the New World",
+    "url": "https://www.tcgplayer.com/product/597065/one-piece-card-game-op09-emperors-in-the-new-world-goldroger-manga",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/597065_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/597065_in_1000x1000.jpg",
     "released": "2024-12-13"
@@ -1284,13 +1282,13 @@
      "low": 6000,
      "mid": 6000
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": {
      "sell": 498000,
      "buy": 380000,
      "stock": 0
     },
-    "jpAsOf": "2026-12-02"
+    "jpAsOf": "2026-12-03"
    }
   },
   {
@@ -1299,7 +1297,7 @@
    "variant": "manga",
    "print": "original",
    "setCode": "OP09",
-   "setName": "Emperors in the New World",
+   "setName": "OP09: Emperors in the New World",
    "name": "Monkey.D.Luffy",
    "nameJa": "モンキー・D・ルフィ",
    "rarity": "SEC",
@@ -1307,8 +1305,8 @@
     "productId": 597068,
     "productName": "Monkey.D.Luffy (119) (Manga)",
     "groupId": 23589,
-    "groupName": "Emperors in the New World",
-    "url": "https://www.tcgplayer.com/product/597068/one-piece-card-game-emperors-in-the-new-world-monkeydluffy-119-manga",
+    "groupName": "OP09: Emperors in the New World",
+    "url": "https://www.tcgplayer.com/product/597068/one-piece-card-game-op09-emperors-in-the-new-world-monkeydluffy-119-manga",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/597068_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/597068_in_1000x1000.jpg",
     "released": "2024-12-13"
@@ -1327,13 +1325,13 @@
      "low": 2000,
      "mid": 2375
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": {
      "sell": 248000,
      "buy": 180000,
      "stock": 0
     },
-    "jpAsOf": "2026-12-02"
+    "jpAsOf": "2026-12-03"
    }
   },
   {
@@ -1342,7 +1340,7 @@
    "variant": "manga",
    "print": "original",
    "setCode": "OP10",
-   "setName": "Royal Blood",
+   "setName": "OP10: Royal Blood",
    "name": "Trafalgar Law",
    "nameJa": "トラファルガー・ロー",
    "rarity": "SEC",
@@ -1350,8 +1348,8 @@
     "productId": 617173,
     "productName": "Trafalgar Law (119) (Manga)",
     "groupId": 23766,
-    "groupName": "Royal Blood",
-    "url": "https://www.tcgplayer.com/product/617173/one-piece-card-game-royal-blood-trafalgar-law-119-manga",
+    "groupName": "OP10: Royal Blood",
+    "url": "https://www.tcgplayer.com/product/617173/one-piece-card-game-op10-royal-blood-trafalgar-law-119-manga",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/617173_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/617173_in_1000x1000.jpg",
     "released": "2025-03-21"
@@ -1367,16 +1365,16 @@
    "price": {
     "en": {
      "market": 621.7,
-     "low": 545.97,
-     "mid": 622.2
+     "low": 544.48,
+     "mid": 601.68
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": {
      "sell": 79800,
      "buy": 40000,
      "stock": 0
     },
-    "jpAsOf": "2026-12-02"
+    "jpAsOf": "2026-12-03"
    }
   },
   {
@@ -1385,7 +1383,7 @@
    "variant": "manga",
    "print": "original",
    "setCode": "OP11",
-   "setName": "A Fist of Divine Speed",
+   "setName": "OP11: A Fist of Divine Speed",
    "name": "Monkey.D.Luffy",
    "nameJa": "モンキー・D・ルフィ",
    "rarity": "SEC",
@@ -1393,8 +1391,8 @@
     "productId": 632499,
     "productName": "Monkey.D.Luffy (118) (Manga)",
     "groupId": 24241,
-    "groupName": "A Fist of Divine Speed",
-    "url": "https://www.tcgplayer.com/product/632499/one-piece-card-game-a-fist-of-divine-speed-monkeydluffy-118-manga",
+    "groupName": "OP11: A Fist of Divine Speed",
+    "url": "https://www.tcgplayer.com/product/632499/one-piece-card-game-op11-a-fist-of-divine-speed-monkeydluffy-118-manga",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/632499_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/632499_in_1000x1000.jpg",
     "released": "2025-06-06"
@@ -1411,15 +1409,15 @@
     "en": {
      "market": 1229.32,
      "low": 837.67,
-     "mid": 1050.51
+     "mid": 1050
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": {
      "sell": 148000,
      "buy": 100000,
      "stock": 0
     },
-    "jpAsOf": "2026-12-02"
+    "jpAsOf": "2026-12-03"
    }
   },
   {
@@ -1428,7 +1426,7 @@
    "variant": "manga",
    "print": "original",
    "setCode": "OP12",
-   "setName": "Legacy of the Master",
+   "setName": "OP12: Legacy of the Master",
    "name": "Jewelry Bonney",
    "nameJa": "ジュエリー・ボニー",
    "rarity": "SEC",
@@ -1436,8 +1434,8 @@
     "productId": 643867,
     "productName": "Jewelry Bonney (118) (Manga)",
     "groupId": 24302,
-    "groupName": "Legacy of the Master",
-    "url": "https://www.tcgplayer.com/product/643867/one-piece-card-game-legacy-of-the-master-jewelry-bonney-118-manga",
+    "groupName": "OP12: Legacy of the Master",
+    "url": "https://www.tcgplayer.com/product/643867/one-piece-card-game-op12-legacy-of-the-master-jewelry-bonney-118-manga",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/643867_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/643867_in_1000x1000.jpg",
     "released": "2025-08-22"
@@ -1454,15 +1452,15 @@
     "en": {
      "market": 688.82,
      "low": 450,
-     "mid": 689.95
+     "mid": 689.4
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": {
      "sell": 79800,
      "buy": 55000,
      "stock": 0
     },
-    "jpAsOf": "2026-12-02"
+    "jpAsOf": "2026-12-03"
    }
   },
   {
@@ -1471,7 +1469,7 @@
    "variant": "manga",
    "print": "original",
    "setCode": "OP13",
-   "setName": "Carrying On His Will",
+   "setName": "OP13: Carrying On His Will",
    "name": "Monkey.D.Luffy",
    "nameJa": "モンキー・D・ルフィ",
    "rarity": "SEC",
@@ -1479,8 +1477,8 @@
     "productId": 657402,
     "productName": "Monkey.D.Luffy (118) (Super Alternate Art)",
     "groupId": 24303,
-    "groupName": "Carrying On His Will",
-    "url": "https://www.tcgplayer.com/product/657402/one-piece-card-game-carrying-on-his-will-monkeydluffy-118-super-alternate-art",
+    "groupName": "OP13: Carrying On His Will",
+    "url": "https://www.tcgplayer.com/product/657402/one-piece-card-game-op13-carrying-on-his-will-monkeydluffy-118-super-alternate-art",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/657402_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/657402_in_1000x1000.jpg",
     "released": "2025-11-07"
@@ -1497,15 +1495,15 @@
     "en": {
      "market": 2245.04,
      "low": 2350,
-     "mid": 2448.5
+     "mid": 2449
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": {
      "sell": 198000,
      "buy": 160000,
      "stock": 0
     },
-    "jpAsOf": "2026-12-02"
+    "jpAsOf": "2026-12-03"
    }
   },
   {
@@ -1514,7 +1512,7 @@
    "variant": "red-manga",
    "print": "original",
    "setCode": "OP13",
-   "setName": "Carrying On His Will",
+   "setName": "OP13: Carrying On His Will",
    "name": "Monkey.D.Luffy",
    "nameJa": "モンキー・D・ルフィ",
    "rarity": "SEC",
@@ -1522,8 +1520,8 @@
     "productId": 657401,
     "productName": "Monkey.D.Luffy (118) (Red Super Alternate Art)",
     "groupId": 24303,
-    "groupName": "Carrying On His Will",
-    "url": "https://www.tcgplayer.com/product/657401/one-piece-card-game-carrying-on-his-will-monkeydluffy-118-red-super-alternate-art",
+    "groupName": "OP13: Carrying On His Will",
+    "url": "https://www.tcgplayer.com/product/657401/one-piece-card-game-op13-carrying-on-his-will-monkeydluffy-118-red-super-alternate-art",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/657401_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/657401_in_1000x1000.jpg",
     "released": "2025-11-07"
@@ -1542,13 +1540,13 @@
      "low": 75000,
      "mid": 87499.5
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": {
      "sell": 1280000,
      "buy": 900000,
      "stock": 0
     },
-    "jpAsOf": "2026-12-02"
+    "jpAsOf": "2026-12-03"
    }
   },
   {
@@ -1557,7 +1555,7 @@
    "variant": "manga",
    "print": "original",
    "setCode": "OP13",
-   "setName": "Carrying On His Will",
+   "setName": "OP13: Carrying On His Will",
    "name": "Portgas.D.Ace",
    "nameJa": "ポートガス・D・エース",
    "rarity": "SEC",
@@ -1565,8 +1563,8 @@
     "productId": 657407,
     "productName": "Portgas.D.Ace (119) (Super Alternate Art)",
     "groupId": 24303,
-    "groupName": "Carrying On His Will",
-    "url": "https://www.tcgplayer.com/product/657407/one-piece-card-game-carrying-on-his-will-portgasdace-119-super-alternate-art",
+    "groupName": "OP13: Carrying On His Will",
+    "url": "https://www.tcgplayer.com/product/657407/one-piece-card-game-op13-carrying-on-his-will-portgasdace-119-super-alternate-art",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/657407_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/657407_in_1000x1000.jpg",
     "released": "2025-11-07"
@@ -1583,15 +1581,15 @@
     "en": {
      "market": 1023.23,
      "low": 917.86,
-     "mid": 938.66
+     "mid": 924.5
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": {
      "sell": 128000,
      "buy": 70000,
      "stock": 0
     },
-    "jpAsOf": "2026-12-02"
+    "jpAsOf": "2026-12-03"
    }
   },
   {
@@ -1600,7 +1598,7 @@
    "variant": "red-manga",
    "print": "original",
    "setCode": "OP13",
-   "setName": "Carrying On His Will",
+   "setName": "OP13: Carrying On His Will",
    "name": "Portgas.D.Ace",
    "nameJa": "ポートガス・D・エース",
    "rarity": "SEC",
@@ -1608,8 +1606,8 @@
     "productId": 657406,
     "productName": "Portgas.D.Ace (119) (Red Super Alternate Art)",
     "groupId": 24303,
-    "groupName": "Carrying On His Will",
-    "url": "https://www.tcgplayer.com/product/657406/one-piece-card-game-carrying-on-his-will-portgasdace-119-red-super-alternate-art",
+    "groupName": "OP13: Carrying On His Will",
+    "url": "https://www.tcgplayer.com/product/657406/one-piece-card-game-op13-carrying-on-his-will-portgasdace-119-red-super-alternate-art",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/657406_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/657406_in_1000x1000.jpg",
     "released": "2025-11-07"
@@ -1628,13 +1626,13 @@
      "low": 4249.99,
      "mid": 4500
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": {
      "sell": 498000,
      "buy": 380000,
      "stock": 0
     },
-    "jpAsOf": "2026-12-02"
+    "jpAsOf": "2026-12-03"
    }
   },
   {
@@ -1643,7 +1641,7 @@
    "variant": "manga",
    "print": "original",
    "setCode": "OP13",
-   "setName": "Carrying On His Will",
+   "setName": "OP13: Carrying On His Will",
    "name": "Sabo",
    "nameJa": "サボ",
    "rarity": "SEC",
@@ -1651,8 +1649,8 @@
     "productId": 657412,
     "productName": "Sabo (120) (Super Alternate Art)",
     "groupId": 24303,
-    "groupName": "Carrying On His Will",
-    "url": "https://www.tcgplayer.com/product/657412/one-piece-card-game-carrying-on-his-will-sabo-120-super-alternate-art",
+    "groupName": "OP13: Carrying On His Will",
+    "url": "https://www.tcgplayer.com/product/657412/one-piece-card-game-op13-carrying-on-his-will-sabo-120-super-alternate-art",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/657412_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/657412_in_1000x1000.jpg",
     "released": "2025-11-07"
@@ -1669,15 +1667,15 @@
     "en": {
      "market": 744.78,
      "low": 492,
-     "mid": 699.84
+     "mid": 699.69
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": {
      "sell": 79800,
      "buy": 55000,
      "stock": 0
     },
-    "jpAsOf": "2026-12-02"
+    "jpAsOf": "2026-12-03"
    }
   },
   {
@@ -1686,7 +1684,7 @@
    "variant": "red-manga",
    "print": "original",
    "setCode": "OP13",
-   "setName": "Carrying On His Will",
+   "setName": "OP13: Carrying On His Will",
    "name": "Sabo",
    "nameJa": "サボ",
    "rarity": "SEC",
@@ -1694,8 +1692,8 @@
     "productId": 657411,
     "productName": "Sabo (120) (Red Super Alternate Art)",
     "groupId": 24303,
-    "groupName": "Carrying On His Will",
-    "url": "https://www.tcgplayer.com/product/657411/one-piece-card-game-carrying-on-his-will-sabo-120-red-super-alternate-art",
+    "groupName": "OP13: Carrying On His Will",
+    "url": "https://www.tcgplayer.com/product/657411/one-piece-card-game-op13-carrying-on-his-will-sabo-120-red-super-alternate-art",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/657411_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/657411_in_1000x1000.jpg",
     "released": "2025-11-07"
@@ -1711,16 +1709,16 @@
    "price": {
     "en": {
      "market": 4800,
-     "low": 3649.99,
-     "mid": 3999.45
+     "low": 3640.94,
+     "mid": 3675
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": {
      "sell": 298000,
      "buy": 220000,
      "stock": 0
     },
-    "jpAsOf": "2026-12-02"
+    "jpAsOf": "2026-12-03"
    }
   },
   {
@@ -1729,7 +1727,7 @@
    "variant": "manga",
    "print": "original",
    "setCode": "OP14",
-   "setName": "The Azure Sea's Seven",
+   "setName": "OP14-EB04: The Azure Sea's Seven",
    "name": "Dracule Mihawk",
    "nameJa": "ジュラキュール・ミホーク",
    "rarity": "SEC",
@@ -1737,8 +1735,8 @@
     "productId": 671448,
     "productName": "Dracule Mihawk (Manga)",
     "groupId": 24537,
-    "groupName": "The Azure Sea's Seven",
-    "url": "https://www.tcgplayer.com/product/671448/one-piece-card-game-the-azure-seas-seven-dracule-mihawk-manga",
+    "groupName": "OP14-EB04: The Azure Sea's Seven",
+    "url": "https://www.tcgplayer.com/product/671448/one-piece-card-game-op14-eb04-the-azure-seas-seven-dracule-mihawk-manga",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/671448_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/671448_in_1000x1000.jpg",
     "released": "2026-01-16"
@@ -1755,15 +1753,15 @@
     "en": {
      "market": 685.28,
      "low": 435.5,
-     "mid": 575.91
+     "mid": 560
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": {
      "sell": 79800,
      "buy": 40000,
      "stock": 0
     },
-    "jpAsOf": "2026-12-02"
+    "jpAsOf": "2026-12-03"
    }
   },
   {
@@ -1772,7 +1770,7 @@
    "variant": "manga",
    "print": "original",
    "setCode": "OP15",
-   "setName": "Adventure on Kami's Island",
+   "setName": "OP15-EB04: Adventure on Kami's Island",
    "name": "Enel",
    "nameJa": "エネル",
    "rarity": "SEC",
@@ -1780,8 +1778,8 @@
     "productId": 685479,
     "productName": "Enel (OP15-118) (Manga)",
     "groupId": 24637,
-    "groupName": "Adventure on Kami's Island",
-    "url": "https://www.tcgplayer.com/product/685479/one-piece-card-game-adventure-on-kamis-island-enel-op15-118-manga",
+    "groupName": "OP15-EB04: Adventure on Kami's Island",
+    "url": "https://www.tcgplayer.com/product/685479/one-piece-card-game-op15-eb04-adventure-on-kamis-island-enel-op15-118-manga",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/685479_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/685479_in_1000x1000.jpg",
     "released": "2026-04-03"
@@ -1797,16 +1795,16 @@
    "price": {
     "en": {
      "market": 811.27,
-     "low": 597.9,
-     "mid": 689
+     "low": 597,
+     "mid": 692.35
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": {
      "sell": 99800,
      "buy": 50000,
      "stock": 0
     },
-    "jpAsOf": "2026-12-02"
+    "jpAsOf": "2026-12-03"
    }
   },
   {
@@ -1815,7 +1813,7 @@
    "variant": "manga",
    "print": "original",
    "setCode": "OP16",
-   "setName": "The Time of Battle",
+   "setName": "OP16: The Time of Battle",
    "name": "Kuzan",
    "nameJa": "クザン",
    "rarity": "R",
@@ -1823,8 +1821,8 @@
     "productId": 696052,
     "productName": "Kuzan (Manga)",
     "groupId": 24664,
-    "groupName": "The Time of Battle",
-    "url": "https://www.tcgplayer.com/product/696052/one-piece-card-game-the-time-of-battle-kuzan-manga",
+    "groupName": "OP16: The Time of Battle",
+    "url": "https://www.tcgplayer.com/product/696052/one-piece-card-game-op16-the-time-of-battle-kuzan-manga",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/696052_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/696052_in_1000x1000.jpg",
     "released": "2026-06-12"
@@ -1840,16 +1838,16 @@
    "price": {
     "en": {
      "market": 1020.99,
-     "low": 493.5,
-     "mid": 799.99
+     "low": 490,
+     "mid": 742.49
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": {
      "sell": 148000,
      "buy": 75000,
      "stock": 0
     },
-    "jpAsOf": "2026-12-02"
+    "jpAsOf": "2026-12-03"
    }
   },
   {
@@ -1858,7 +1856,7 @@
    "variant": "manga",
    "print": "original",
    "setCode": "OP16",
-   "setName": "The Time of Battle",
+   "setName": "OP16: The Time of Battle",
    "name": "Sakazuki",
    "nameJa": "サカズキ",
    "rarity": "SR",
@@ -1866,8 +1864,8 @@
     "productId": 695986,
     "productName": "Sakazuki (Manga)",
     "groupId": 24664,
-    "groupName": "The Time of Battle",
-    "url": "https://www.tcgplayer.com/product/695986/one-piece-card-game-the-time-of-battle-sakazuki-manga",
+    "groupName": "OP16: The Time of Battle",
+    "url": "https://www.tcgplayer.com/product/695986/one-piece-card-game-op16-the-time-of-battle-sakazuki-manga",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/695986_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/695986_in_1000x1000.jpg",
     "released": "2026-06-12"
@@ -1886,13 +1884,13 @@
      "low": 699,
      "mid": 752.5
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": {
      "sell": 148000,
      "buy": 75000,
      "stock": 0
     },
-    "jpAsOf": "2026-12-02"
+    "jpAsOf": "2026-12-03"
    }
   },
   {
@@ -1901,7 +1899,7 @@
    "variant": "manga",
    "print": "original",
    "setCode": "OP16",
-   "setName": "The Time of Battle",
+   "setName": "OP16: The Time of Battle",
    "name": "Borsalino",
    "nameJa": "ボルサリーノ",
    "rarity": "R",
@@ -1909,8 +1907,8 @@
     "productId": 696108,
     "productName": "Borsalino (Manga)",
     "groupId": 24664,
-    "groupName": "The Time of Battle",
-    "url": "https://www.tcgplayer.com/product/696108/one-piece-card-game-the-time-of-battle-borsalino-manga",
+    "groupName": "OP16: The Time of Battle",
+    "url": "https://www.tcgplayer.com/product/696108/one-piece-card-game-op16-the-time-of-battle-borsalino-manga",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/696108_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/696108_in_1000x1000.jpg",
     "released": "2026-06-12"
@@ -1927,15 +1925,15 @@
     "en": {
      "market": 926.72,
      "low": 550,
-     "mid": 650
+     "mid": 655
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": {
      "sell": 148000,
      "buy": 75000,
      "stock": 0
     },
-    "jpAsOf": "2026-12-02"
+    "jpAsOf": "2026-12-03"
    }
   },
   {
@@ -1944,7 +1942,7 @@
    "variant": "manga",
    "print": "original",
    "setCode": "OP17",
-   "setName": "The World's Strongest Warriors",
+   "setName": "OP17: The World's Strongest Warriors",
    "name": "Edward.Newgate",
    "nameJa": "エドワード・ニューゲート",
    "rarity": "SR",
@@ -1952,8 +1950,8 @@
     "productId": 712083,
     "productName": "Edward.Newgate (005) (Manga)",
     "groupId": 24736,
-    "groupName": "The World's Strongest Warriors",
-    "url": "https://www.tcgplayer.com/product/712083/one-piece-card-game-the-worlds-strongest-warriors-edwardnewgate-005-manga",
+    "groupName": "OP17: The World's Strongest Warriors",
+    "url": "https://www.tcgplayer.com/product/712083/one-piece-card-game-op17-the-worlds-strongest-warriors-edwardnewgate-005-manga",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/712083_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/712083_in_1000x1000.jpg",
     "released": "2026-08-28"
@@ -1969,16 +1967,16 @@
    "price": {
     "en": {
      "market": 984.3,
-     "low": 642,
-     "mid": 779.99
+     "low": 640,
+     "mid": 800
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": {
      "sell": 79800,
      "buy": 60000,
      "stock": 0
     },
-    "jpAsOf": "2026-12-02"
+    "jpAsOf": "2026-12-03"
    }
   },
   {
@@ -1987,7 +1985,7 @@
    "variant": "manga",
    "print": "original",
    "setCode": "OP17",
-   "setName": "The World's Strongest Warriors",
+   "setName": "OP17: The World's Strongest Warriors",
    "name": "Shanks",
    "nameJa": "シャンクス",
    "rarity": "SR",
@@ -1995,8 +1993,8 @@
     "productId": 712084,
     "productName": "Shanks (022) (Manga)",
     "groupId": 24736,
-    "groupName": "The World's Strongest Warriors",
-    "url": "https://www.tcgplayer.com/product/712084/one-piece-card-game-the-worlds-strongest-warriors-shanks-022-manga",
+    "groupName": "OP17: The World's Strongest Warriors",
+    "url": "https://www.tcgplayer.com/product/712084/one-piece-card-game-op17-the-worlds-strongest-warriors-shanks-022-manga",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/712084_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/712084_in_1000x1000.jpg",
     "released": "2026-08-28"
@@ -2011,17 +2009,17 @@
    },
    "price": {
     "en": {
-     "market": 1386.66,
+     "market": 1327.3,
      "low": 880,
-     "mid": 967.5
+     "mid": 1000
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": {
      "sell": 148000,
      "buy": 80000,
      "stock": 0
     },
-    "jpAsOf": "2026-12-02"
+    "jpAsOf": "2026-12-03"
    }
   },
   {
@@ -2030,7 +2028,7 @@
    "variant": "manga",
    "print": "original",
    "setCode": "OP17",
-   "setName": "The World's Strongest Warriors",
+   "setName": "OP17: The World's Strongest Warriors",
    "name": "Kaido",
    "nameJa": "カイドウ",
    "rarity": "SR",
@@ -2038,8 +2036,8 @@
     "productId": 712090,
     "productName": "Kaido (062) (Manga)",
     "groupId": 24736,
-    "groupName": "The World's Strongest Warriors",
-    "url": "https://www.tcgplayer.com/product/712090/one-piece-card-game-the-worlds-strongest-warriors-kaido-062-manga",
+    "groupName": "OP17: The World's Strongest Warriors",
+    "url": "https://www.tcgplayer.com/product/712090/one-piece-card-game-op17-the-worlds-strongest-warriors-kaido-062-manga",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/712090_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/712090_in_1000x1000.jpg",
     "released": "2026-08-28"
@@ -2056,15 +2054,15 @@
     "en": {
      "market": 887.09,
      "low": 600,
-     "mid": 753.12
+     "mid": 750
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": {
      "sell": 79800,
      "buy": 35000,
      "stock": 0
     },
-    "jpAsOf": "2026-12-02"
+    "jpAsOf": "2026-12-03"
    }
   },
   {
@@ -2073,7 +2071,7 @@
    "variant": "manga",
    "print": "original",
    "setCode": "OP17",
-   "setName": "The World's Strongest Warriors",
+   "setName": "OP17: The World's Strongest Warriors",
    "name": "Monkey.D.Luffy",
    "nameJa": "モンキー・D・ルフィ",
    "rarity": "L",
@@ -2081,8 +2079,8 @@
     "productId": 712114,
     "productName": "Monkey.D.Luffy (079) (Super Leader Alternate Art)",
     "groupId": 24736,
-    "groupName": "The World's Strongest Warriors",
-    "url": "https://www.tcgplayer.com/product/712114/one-piece-card-game-the-worlds-strongest-warriors-monkeydluffy-079-super-leader-alternate-art",
+    "groupName": "OP17: The World's Strongest Warriors",
+    "url": "https://www.tcgplayer.com/product/712114/one-piece-card-game-op17-the-worlds-strongest-warriors-monkeydluffy-079-super-leader-alternate-art",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/712114_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/712114_in_1000x1000.jpg",
     "released": "2026-08-28"
@@ -2099,15 +2097,15 @@
     "en": {
      "market": 830.97,
      "low": 749.01,
-     "mid": 964.99
+     "mid": 950
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": {
      "sell": 128000,
      "buy": 65000,
      "stock": 0
     },
-    "jpAsOf": "2026-12-02"
+    "jpAsOf": "2026-12-03"
    }
   },
   {
@@ -2116,7 +2114,7 @@
    "variant": "manga",
    "print": "original",
    "setCode": "OP17",
-   "setName": "The World's Strongest Warriors",
+   "setName": "OP17: The World's Strongest Warriors",
    "name": "Charlotte Linlin",
    "nameJa": "シャーロット・リンリン",
    "rarity": "SR",
@@ -2124,8 +2122,8 @@
     "productId": 708072,
     "productName": "Charlotte Linlin (112) (Manga)",
     "groupId": 24736,
-    "groupName": "The World's Strongest Warriors",
-    "url": "https://www.tcgplayer.com/product/708072/one-piece-card-game-the-worlds-strongest-warriors-charlotte-linlin-112-manga",
+    "groupName": "OP17: The World's Strongest Warriors",
+    "url": "https://www.tcgplayer.com/product/708072/one-piece-card-game-op17-the-worlds-strongest-warriors-charlotte-linlin-112-manga",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/708072_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/708072_in_1000x1000.jpg",
     "released": "2026-08-28"
@@ -2142,15 +2140,15 @@
     "en": {
      "market": 531.59,
      "low": 479.99,
-     "mid": 611.77
+     "mid": 600
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": {
      "sell": 79800,
      "buy": 55000,
      "stock": 2
     },
-    "jpAsOf": "2026-12-02"
+    "jpAsOf": "2026-12-03"
    }
   },
   {
@@ -2159,7 +2157,7 @@
    "variant": "manga",
    "print": "original",
    "setCode": "OP18",
-   "setName": "The Dominance of God",
+   "setName": "OP18: The Dominance of God",
    "name": "Nico Robin",
    "nameJa": "ニコ・ロビン",
    "rarity": "SR",
@@ -2167,8 +2165,8 @@
     "productId": 712893,
     "productName": "Nico Robin (Manga)",
     "groupId": 24833,
-    "groupName": "The Dominance of God",
-    "url": "https://www.tcgplayer.com/product/712893/one-piece-card-game-the-dominance-of-god-nico-robin-manga",
+    "groupName": "OP18: The Dominance of God",
+    "url": "https://www.tcgplayer.com/product/712893/one-piece-card-game-op18-the-dominance-of-god-nico-robin-manga",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/712893_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/712893_in_1000x1000.jpg",
     "released": "2026-11-20"
@@ -2183,17 +2181,17 @@
    },
    "price": {
     "en": {
-     "market": 1211.87,
-     "low": 1099.99,
-     "mid": 1330.99
+     "market": 1210.53,
+     "low": 1039.99,
+     "mid": 1330.98
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": {
      "sell": 99800,
      "buy": 50000,
      "stock": 0
     },
-    "jpAsOf": "2026-12-02"
+    "jpAsOf": "2026-12-03"
    }
   },
   {
@@ -2202,7 +2200,7 @@
    "variant": "manga",
    "print": "original",
    "setCode": "OP18",
-   "setName": "The Dominance of God",
+   "setName": "OP18: The Dominance of God",
    "name": "Saint Gunko",
    "nameJa": "軍子宮",
    "rarity": "L",
@@ -2210,8 +2208,8 @@
     "productId": 731750,
     "productName": "Saint Gunko (060) (Super Leader Alternate Art)",
     "groupId": 24833,
-    "groupName": "The Dominance of God",
-    "url": "https://www.tcgplayer.com/product/731750/one-piece-card-game-the-dominance-of-god-saint-gunko-060-super-leader-alternate-art",
+    "groupName": "OP18: The Dominance of God",
+    "url": "https://www.tcgplayer.com/product/731750/one-piece-card-game-op18-the-dominance-of-god-saint-gunko-060-super-leader-alternate-art",
     "thumb": "https://tcgplayer-cdn.tcgplayer.com/product/731750_200w.jpg",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/731750_in_1000x1000.jpg",
     "released": "2026-11-20"
@@ -2226,17 +2224,17 @@
    },
    "price": {
     "en": {
-     "market": 701.44,
-     "low": 679,
-     "mid": 705.95
+     "market": 700.36,
+     "low": 650,
+     "mid": 700
     },
-    "enAsOf": "2026-12-02",
+    "enAsOf": "2026-12-03",
     "jp": {
      "sell": 79800,
      "buy": 40000,
      "stock": 0
     },
-    "jpAsOf": "2026-12-02"
+    "jpAsOf": "2026-12-03"
    }
   },
   {
@@ -2245,7 +2243,7 @@
    "variant": "manga",
    "print": "original",
    "setCode": "OP18",
-   "setName": "The Dominance of God",
+   "setName": "OP18: The Dominance of God",
    "name": null,
    "nameJa": "軍子宮",
    "rarity": "SR",
@@ -2258,7 +2256,6 @@
     "thumb": null,
     "image": null
    },
-   "stale": true,
    "price": {
     "en": null,
     "enAsOf": null,
@@ -2267,7 +2264,7 @@
      "buy": 220000,
      "stock": 0
     },
-    "jpAsOf": "2026-12-02"
+    "jpAsOf": "2026-12-03"
    }
   }
  ]
